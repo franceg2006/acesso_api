@@ -1,2 +1,2 @@
-app = FastAPI()
-uvicorn main:api
+fastapi
+uvicorn
