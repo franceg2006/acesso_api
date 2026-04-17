@@ -10,5 +10,3 @@ def ler_nome(nome: str):
 @app.get("/somar")
 def somar(n1: float, n2: float):
     return {"resultado": n1 + n2}    
-
-    
